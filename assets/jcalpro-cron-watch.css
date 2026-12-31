@@ -1,0 +1,105 @@
+/* JCALPRO Cron Watch — styles scoped to its administration page. */
+.jcalpro-cronwatch {
+    --jc-bg: #0d1925;
+    --jc-panel: #112130;
+    --jc-inset: #0b1723;
+    --jc-line: #2a3d4b;
+    --jc-text: #edf4f7;
+    --jc-muted: #b1c1d1;
+    --jc-lime: #b8f348;
+    --jc-cyan: #59d0e0;
+    --jc-amber: #ffd17d;
+    color: var(--jc-text);
+    font-size: 14px;
+    line-height: 1.55;
+}
+.jcalpro-cronwatch *, .jcalpro-cronwatch *::before, .jcalpro-cronwatch *::after { box-sizing: border-box; }
+.jcalpro-cronwatch-shell {
+    max-width: 1500px;
+    padding: clamp(18px, 3vw, 46px);
+    border: 1px solid var(--jc-line);
+    border-radius: 24px;
+    background: radial-gradient(ellipse at 0 0, #203839 0, transparent 50%), var(--jc-bg);
+}
+.jcalpro-cronwatch h1, .jcalpro-cronwatch h2, .jcalpro-cronwatch h3, .jcalpro-cronwatch p { margin: 0; color: inherit; }
+.jcalpro-cronwatch h1 { padding: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.15; font-weight: 750; letter-spacing: -.035em; }
+.jcalpro-cronwatch h2 { font-size: 21px; font-weight: 650; line-height: 1.3; }
+.jcalpro-cronwatch h3 { font-size: 14px; font-weight: 650; line-height: 1.4; overflow-wrap: anywhere; }
+.jcalpro-cronwatch p { font-size: inherit; }
+.jcalpro-cronwatch-header, .jcalpro-cronwatch-brand, .jcalpro-cronwatch-run, .jcalpro-cronwatch-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.jcalpro-cronwatch-header { align-items: flex-start; margin-bottom: 28px; }
+.jcalpro-cronwatch-brand { justify-content: flex-start; }
+.jcalpro-cronwatch-mark { display: grid; place-items: center; flex: 0 0 66px; height: 66px; border-radius: 17px; background: var(--jc-lime); color: #122000; font-size: 38px; line-height: 1; font-weight: 800; box-shadow: 0 8px 30px #b8f32020; }
+.jcalpro-cronwatch-kicker { color: var(--jc-lime); font-weight: 800; letter-spacing: .19em; font-size: 12px; }
+.jcalpro-cronwatch-brand p { color: var(--jc-muted); margin-top: 5px; }
+.jcalpro-cronwatch-version { border: 1px solid var(--jc-line); border-radius: 40px; color: var(--jc-muted); padding: 4px 11px; font: 12px/1.5 monospace; white-space: nowrap; }
+.jcalpro-cronwatch-panel, .jcalpro-cronwatch-notice { margin: 0 0 18px; padding: clamp(16px, 2.5vw, 26px); border: 1px solid var(--jc-line); border-radius: 16px; background: var(--jc-panel); }
+.jcalpro-cronwatch-panel p { color: var(--jc-muted); margin-top: 7px; }
+.jcalpro-cronwatch-url { color: var(--jc-cyan) !important; overflow-wrap: anywhere; font: 13px/1.55 Consolas, monospace; }
+.jcalpro-cronwatch-button { display: inline-block; border: 1px solid transparent; border-radius: 10px; background: var(--jc-lime); color: #142300; font-size: 14px; font-weight: 750; padding: 12px 18px; white-space: nowrap; cursor: pointer; }
+.jcalpro-cronwatch-button:hover { background: #cef986; }
+.jcalpro-cronwatch button:focus-visible, .jcalpro-cronwatch a:focus-visible { outline: 2px solid var(--jc-cyan); outline-offset: 4px; }
+.jcalpro-cronwatch-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.jcalpro-cronwatch-stat { padding: 19px; min-width: 0; border: 1px solid var(--jc-line); border-radius: 14px; background: var(--jc-panel); }
+.jcalpro-cronwatch-stat > span { font-size: 13px; color: var(--jc-muted); }
+.jcalpro-cronwatch-stat > strong { display: block; margin: 8px 0; font-size: clamp(22px, 2.6vw, 34px); line-height: 1.2; letter-spacing: -.025em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.jcalpro-cronwatch-stat p { color: var(--jc-muted); font-size: 12px; }
+.jcalpro-cronwatch-accent { color: var(--jc-lime); }
+.jcalpro-cronwatch-cyan { color: var(--jc-cyan); }
+.jcalpro-cronwatch-amber { color: var(--jc-amber); }
+.jcalpro-cronwatch-notice { border-left: 4px solid var(--jc-amber); color: #ffe1aa; }
+.jcalpro-cronwatch-headers { margin-top: 20px; border: 1px solid var(--jc-line); border-radius: 10px; overflow: hidden; }
+.jcalpro-cronwatch-item { display: grid; grid-template-columns: minmax(180px, .9fr) minmax(0, 1.25fr); gap: 16px; align-items: start; padding: 15px; border-bottom: 1px solid var(--jc-line); }
+.jcalpro-cronwatch-item:nth-child(odd) { background: var(--jc-inset); }
+.jcalpro-cronwatch-item:last-child { border-bottom: 0; }
+.jcalpro-cronwatch-item-name p { font-size: 12px; }
+.jcalpro-cronwatch-item-value { min-width: 0; }
+.jcalpro-cronwatch-item code { display: block; background: transparent; color: var(--jc-text); padding: 5px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word; font-size: 13px; line-height: 1.55; }
+.jcalpro-cronwatch-tag { display: inline-block; border: 1px solid var(--jc-line); border-radius: 99px; padding: 2px 8px; color: var(--jc-muted); font-size: 11px; line-height: 1.6; }
+.jcalpro-cronwatch-present { border-color: #37616a; color: var(--jc-cyan); background: #14323c; }
+.jcalpro-cronwatch-footnote { color: var(--jc-muted) !important; font-size: 12px !important; margin: 22px 0 !important; }
+.jcalpro-cronwatch-footer { border-top: 1px solid var(--jc-line); padding-top: 17px; color: var(--jc-muted); font-size: 12px; align-items: flex-start; }
+.jcalpro-cronwatch-footer a { color: var(--jc-lime); text-decoration: none; }
+.jcalpro-cronwatch-footer a:hover { text-decoration: underline; }
+@media (max-width: 960px) {
+    .jcalpro-cronwatch-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 782px) {
+    .jcalpro-cronwatch-header, .jcalpro-cronwatch-run, .jcalpro-cronwatch-footer { flex-wrap: wrap; }
+    .jcalpro-cronwatch-brand { gap: 10px; }
+    .jcalpro-cronwatch-mark { flex-basis: 46px; height: 46px; font-size: 27px; border-radius: 12px; }
+    .jcalpro-cronwatch-item { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+@media (max-width: 480px) { .jcalpro-cronwatch-summary { grid-template-columns: minmax(0, 1fr); } }
+
+
+.jcalpro-cronwatch-summary { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.jcalpro-cronwatch-status { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 16px; }
+.jcalpro-cronwatch-status > div { flex: 1 1 185px; background: var(--jc-inset); border: 1px solid var(--jc-line); border-radius: 10px; padding: 15px; min-width: 0; }
+.jcalpro-cronwatch-status strong { display: block; font-size: 16px; margin-top: 5px; overflow-wrap: anywhere; }
+.jcalpro-cronwatch-status span { color: var(--jc-muted); font-size: 12px; }
+.jcalpro-cronwatch-table-wrap { overflow-x: auto; margin-top: 16px; border: 1px solid var(--jc-line); border-radius: 11px; }
+.jcalpro-cronwatch-table { width: 100%; border-collapse: collapse; text-align: left; min-width: 660px; }
+.jcalpro-cronwatch-table th, .jcalpro-cronwatch-table td { padding: 12px 14px; border-bottom: 1px solid var(--jc-line); vertical-align: top; }
+.jcalpro-cronwatch-table th { font-size: 12px; color: var(--jc-muted); background: var(--jc-inset); }
+.jcalpro-cronwatch-table tr:last-child td { border-bottom: 0; }
+.jcalpro-cronwatch-table tbody tr:nth-child(even) { background: var(--jc-inset); }
+.jcalpro-cronwatch-table code { padding: 0; color: var(--jc-text); background: transparent; font-size: 13px; overflow-wrap: anywhere; white-space: normal; }
+.jcalpro-cronwatch-table td:first-child { width: 40%; }
+.jcalpro-cronwatch-table td:nth-child(2) { white-space: nowrap; }
+.jcalpro-cronwatch-table small { display: block; color: var(--jc-muted); margin-top: 3px; }
+.jcalpro-cronwatch-scroll { max-height: 600px; overflow-y: auto; }
+.jcalpro-cronwatch-table thead th { position: sticky; top: 0; }
+.jcalpro-cronwatch .jcalpro-cronwatch-finding { border-left: 3px solid var(--jc-cyan); padding: 12px 15px; margin-top: 15px; background: var(--jc-inset); border-radius: 7px; }
+.jcalpro-cronwatch .jcalpro-cronwatch-finding-review { border-left-color: var(--jc-amber); }
+.jcalpro-cronwatch .jcalpro-cronwatch-finding h3 { font-size: 15px; }
+.jcalpro-cronwatch .jcalpro-cronwatch-finding p { font-size: 13px; }
+.jcalpro-cronwatch .jcalpro-cronwatch-finding a { color: var(--jc-cyan); }
+.jcalpro-cronwatch-distribution { display: flex; height: 12px; border-radius: 99px; overflow: hidden; background: var(--jc-inset); border: 1px solid var(--jc-line); margin-top: 12px; }
+.jcalpro-cronwatch-distribution span { height: 100%; }
+.jcalpro-cronwatch-overdue-bar { background: var(--jc-amber); }
+.jcalpro-cronwatch-due-bar { background: var(--jc-cyan); }
+.jcalpro-cronwatch-future-bar { background: var(--jc-lime); }
+.jcalpro-cronwatch a:focus-visible, .jcalpro-cronwatch-table-wrap:focus-visible { outline: 2px solid var(--jc-cyan); outline-offset: 4px; }
+@media (max-width: 1240px) { .jcalpro-cronwatch-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .jcalpro-cronwatch-summary { grid-template-columns: minmax(0, 1fr); } }
